@@ -1,0 +1,128 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard Quản Lý Server</title>
+
+<style>
+body{
+    margin:0;
+    font-family:-apple-system,BlinkMacSystemFont,sans-serif;
+    background:#f2f2f7;
+    color:#1c1c1e;
+}
+
+.header{
+    background:#0a84ff;
+    color:white;
+    padding:18px;
+    text-align:center;
+    font-weight:600;
+    font-size:17px;
+}
+
+.container{
+    max-width:480px;
+    margin:30px auto;
+    padding:15px;
+}
+
+.card{
+    background:white;
+    border-radius:16px;
+    padding:20px;
+    box-shadow:0 6px 18px rgba(0,0,0,0.06);
+    margin-bottom:20px;
+}
+
+.server{
+    background:#f9f9fb;
+    border-radius:12px;
+    padding:15px;
+    margin-bottom:15px;
+}
+
+.status{
+    font-size:13px;
+    margin-bottom:8px;
+}
+
+.online{
+    color:#34c759;
+}
+
+.offline{
+    color:#ff3b30;
+}
+
+button{
+    width:100%;
+    background:#0a84ff;
+    color:white;
+    border:none;
+    padding:10px;
+    border-radius:10px;
+    font-size:14px;
+    font-weight:600;
+    cursor:pointer;
+}
+
+button:active{
+    background:#0066cc;
+}
+
+.footer{
+    text-align:center;
+    font-size:12px;
+    color:#8e8e93;
+    margin-top:40px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="header">
+Dashboard Quản Lý Server iOS
+</div>
+
+<div class="container">
+
+<div class="card">
+
+<div class="server">
+<b>Server Singapore</b><br>
+IP: 123.123.123.123<br>
+Port: 1080<br>
+<div class="status online">● Online</div>
+<a href="sg.mobileconfig"><button>Cài Cấu Hình</button></a>
+</div>
+
+<div class="server">
+<b>Server Japan</b><br>
+IP: 111.111.111.111<br>
+Port: 1080<br>
+<div class="status online">● Online</div>
+<a href="jp.mobileconfig"><button>Cài Cấu Hình</button></a>
+</div>
+
+<div class="server">
+<b>Server US</b><br>
+IP: 222.222.222.222<br>
+Port: 1080<br>
+<div class="status offline">● Offline</div>
+<button disabled>Không khả dụng</button>
+</div>
+
+</div>
+
+</div>
+
+<div class="footer">
+© 2026 Server Management Panel
+</div>
+
+</body>
+</html>
